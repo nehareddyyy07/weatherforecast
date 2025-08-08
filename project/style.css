@@ -1,0 +1,102 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    background-image:url('https://i0.wp.com/www.metgraphics.net/wp-content/uploads/2018/09/background-39494.jpg?fit=2500%2C1367&ssl=1');
+    color:rgba(255, 255, 255, 0.858);
+    text-align:center;
+    background-size: cover;
+}
+#place{
+    background-color:rgba(245, 245, 220, 0.652) ;
+    float:right;
+    border-color:4px solid rgba(128, 128, 128, 0.505);
+    border-width:4px;
+    padding:10px;
+    width:17%;
+    border-radius:3px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#btn{
+    float:right;
+    border-color:4px solid rgba(128, 128, 128, 0.505);
+    border-width:4px;
+    color:rgba(0, 0, 0, 0.707);
+    padding:10px;
+    border-radius:5px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color:rgba(245, 245, 220, 0.652) ;
+}
+.heading1{
+    font-size:3rem;
+    margin-top:10px;
+    font-weight:200;
+    font-style:oblique;
+}
+#information{
+    text-align:center;
+    padding-top:30px;
+    font-size:2rem;
+    color:rgba(255, 255, 255, 0.858);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+@media screen and(max-width:768px) {
+    body{
+      background-size: cover;
+       background-position: center;
+        background-repeat: no-repeat;
+        font-size: 19px; 
+        padding: 10px;
+    }
+
+    #place, #btn {
+        float: none;
+        display: block;
+        width: 90%;
+        margin: 10px auto;
+        font-size: 1rem;
+    }
+
+    .heading1 {
+        font-size: 2rem;
+    }
+
+    #information {
+        font-size: 1.5rem;
+        padding: 20px;
+    }
+}
+@media (max-width: 576px) {
+    body {
+        background-repeat: no-repeat;
+        background-position: center;
+        background-attachment: fixed;
+        color: white;
+        font-size: 16px; 
+        text-align: center;
+        padding: 10px;
+    }
+
+    #place {
+        background-color: rgba(0, 0, 0, 0.6); 
+        padding: 15px;
+        border-radius: 10px;
+        margin: 10px auto;
+        max-width: 90%;
+    }
+    img{
+        width: 100%;
+        height: auto;
+    }
+
+    .twopage {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+}
+
+
+
